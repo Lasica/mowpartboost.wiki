@@ -2,6 +2,8 @@ Welcome to the mowpartboost wiki!
 
 Useful links:
 
+Rstudio: https://www.rstudio.com/online-learning/
+
 Xgboost:
 
 https://www.kaggle.com/nigelcarpenter/simple-xgboost-starter
