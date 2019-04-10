@@ -15,3 +15,4 @@ https://homes.cs.washington.edu/~tqchen/pdf/BoostedTree.pdf
 Rpart:
 
 R:
+http://staff.elka.pw.edu.pl/~pcichosz/mow/mow-R.html
